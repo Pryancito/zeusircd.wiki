@@ -2,22 +2,22 @@
 
 ~~~
 $ sudo yum -y install epel-release
-$ sudo yum -y install wget nano gcc cpp gcc-c++ openssl-devel sqlite-devel git make boost-devel iptables-devel sudo
+$ sudo yum -y install wget nano gcc cpp gcc-c++ openssl-devel sqlite-devel git make sudo icu-devtools libmicrohttpd-devel gettext autoconf automake libtool libmaxminddb-devel libmysqlclient-devel
 $ git clone https://github.com/Pryancito/zeusircd.git
 $ cd zeusircd
+$ ./configure
 $ make
-$ echo "$(whoami)    ALL=(ALL) NOPASSWD: ALL" | sudo tee -a /etc/sudoers > /dev/null
 $ ./Zeus -start
 ~~~
 
 ## Installation on Debian Ubuntu
 
 ~~~
-$ sudo apt-get install wget nano gcc cpp g++ libssl-dev libsqlite3-dev git make libboost-all-dev iptables-dev sudo
+$ sudo apt-get install nano gcc cpp g++ libssl-dev libsqlite3-dev git make sudo libmicrohttpd-dev gettext libicu-dev autoconf automake openssl libtool libmaxminddb-dev libmysqlclient-dev
 $ git clone https://github.com/Pryancito/zeusircd.git
 $ cd zeusircd
+$ ./configure
 $ make
-$ echo "$(whoami)    ALL=(ALL) NOPASSWD: ALL" | sudo tee -a /etc/sudoers > /dev/null
 $ ./Zeus -start
 ~~~
 
