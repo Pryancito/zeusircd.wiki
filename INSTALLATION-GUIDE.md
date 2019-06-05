@@ -24,7 +24,7 @@ $ ./Zeus -start
 ## Installation on FreeBSD 12
 
 ~~~
-# pkg install gcc sqlite3 gmake libmicrohttpd gettext autoconf automake libtool git bash libmaxminddb libmysqlclient
+# pkg install gcc sqlite3 gmake libmicrohttpd gettext autoconf automake libtool git bash libmaxminddb mysql57-client
 $ git clone https://github.com/Pryancito/zeusircd.git
 $ cd zeusircd
 $ ./configure
