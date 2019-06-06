@@ -29,6 +29,8 @@ $ git clone https://github.com/Pryancito/zeusircd.git
 $ cd zeusircd
 $ ./configure
 $ gmake -f Makefile.bsd
+$ echo "export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/path/to/zeusircd/gc/.libs" >> ~/.profile
+$ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/path/to/zeusircd/gc/.libs
 $ ./Zeus -start
 ~~~
 
