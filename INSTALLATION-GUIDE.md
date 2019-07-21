@@ -2,7 +2,7 @@
 
 ~~~
 $ sudo yum -y install epel-release
-$ sudo yum -y install wget nano gcc cpp gcc-c++ openssl-devel sqlite-devel git make sudo icu-devtools libmicrohttpd-devel gettext autoconf automake libtool libmaxminddb-devel libmysqlclient-devel
+$ sudo yum -y install wget nano gcc cpp gcc-c++ openssl-devel sqlite-devel git make icu-devtools gettext libmaxminddb-devel libmysqlclient-devel
 $ git clone https://github.com/Pryancito/zeusircd.git
 $ cd zeusircd
 $ ./configure
@@ -13,7 +13,7 @@ $ ./Zeus -start
 ## Installation on Debian Ubuntu
 
 ~~~
-$ sudo apt-get install nano gcc cpp g++ libssl-dev libsqlite3-dev git make sudo libmicrohttpd-dev gettext libicu-dev autoconf automake openssl libtool libmaxminddb-dev libmysqlclient-dev
+$ sudo apt-get install nano gcc cpp g++ libssl-dev libsqlite3-dev git make gettext libicu-dev openssl libmaxminddb-dev libmysqlclient-dev
 $ git clone https://github.com/Pryancito/zeusircd.git
 $ cd zeusircd
 $ ./configure
@@ -24,7 +24,7 @@ $ ./Zeus -start
 ## Installation on FreeBSD 12
 
 ~~~
-# pkg install gcc sqlite3 gmake libmicrohttpd gettext autoconf automake libtool git bash libmaxminddb mysql57-client
+# pkg install gcc sqlite3 gmake gettext git bash libmaxminddb mysql57-client
 $ git clone https://github.com/Pryancito/zeusircd.git
 $ cd zeusircd
 $ ./configure
