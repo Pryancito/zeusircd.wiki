@@ -24,7 +24,7 @@ $ ./Zeus -start
 ## Installation on FreeBSD 12
 
 ~~~
-# pkg install gcc8 sqlite3 gmake gettext git bash libmaxminddb mysql57-client
+# pkg install gcc8 sqlite3 gmake gettext git bash nano libmaxminddb mysql57-client
 $ git clone https://github.com/Pryancito/zeusircd.git
 $ cd zeusircd
 $ ./configure
