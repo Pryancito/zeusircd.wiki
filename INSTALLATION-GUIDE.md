@@ -35,13 +35,12 @@ $ ./Zeus -start
 ## SSL and Config
 
 ~~~
-Don't forget to edit the config, enjoy !
 If you want SSL support install certs by this way:
 $ cd tools
 $ ./gencert
 Don't forget to edit the config, enjoy !
 $ nano zeus.conf 
 ~~~
-[More info](http://www.zeusircd.net)
+[More info](https://zeusircd.net)
 
 
