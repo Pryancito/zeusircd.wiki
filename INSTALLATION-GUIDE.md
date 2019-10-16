@@ -2,7 +2,7 @@
 
 ~~~
 $ sudo yum -y install epel-release
-$ sudo yum -y install wget nano gcc cpp gcc-c++ openssl-devel sqlite-devel git make icu-devtools gettext libmaxminddb-devel libmysqlclient-devel
+$ sudo yum -y install wget nano gcc cpp gcc-c++ openssl-devel sqlite-devel git make icu-devtools gettext libmaxminddb-devel MariaDB-client MariaDB-shared
 $ git clone https://github.com/Pryancito/zeusircd.git
 $ cd zeusircd
 $ ./configure
@@ -13,7 +13,7 @@ $ ./Zeus -start
 ## Installation on Debian Ubuntu
 
 ~~~
-$ sudo apt-get install nano gcc cpp g++ libssl-dev libsqlite3-dev git make gettext libicu-dev openssl libmaxminddb0 libmaxminddb-dev mmdb-bin libmysqlclient-dev
+$ sudo apt-get install nano gcc cpp g++ libssl-dev libsqlite3-dev git make gettext libicu-dev openssl libmaxminddb0 libmaxminddb-dev mmdb-bin libmariadb-dev
 $ git clone https://github.com/Pryancito/zeusircd.git
 $ cd zeusircd
 $ ./configure
@@ -24,7 +24,7 @@ $ ./Zeus -start
 ## Installation on FreeBSD 12
 
 ~~~
-# pkg install gcc8 sqlite3 gmake gettext git bash nano libmaxminddb mysql57-client
+# pkg install gcc8 sqlite3 gmake gettext git bash nano libmaxminddb mariadb103-client
 $ git clone https://github.com/Pryancito/zeusircd.git
 $ cd zeusircd
 $ ./configure
@@ -42,5 +42,3 @@ Don't forget to edit the config, enjoy !
 $ nano zeus.conf 
 ~~~
 [More info](https://zeusircd.net)
-
-
