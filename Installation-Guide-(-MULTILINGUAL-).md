@@ -26,6 +26,7 @@ $ ./Zeus -start
 ~~~
 # pkg install gcc8 sqlite3 gmake gettext git bash nano libmaxminddb mariadb103-client
 $ git clone https://github.com/Pryancito/zeusircd.git
+"Change mariadb to mysql on headers of zeusircd/include/mysql.h"
 $ cd zeusircd
 $ ./configure
 $ gmake -f Makefile.bsd
