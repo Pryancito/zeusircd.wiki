@@ -27,7 +27,7 @@ $ ./Zeus -start
 # pkg install gcc8 sqlite3 gmake gettext git bash nano libmaxminddb mariadb103-client cmake
 # git clone https://github.com/apache/qpid-proton.git
 # cd qpid-proton
-# mkdir build && cd build && gmake all && gmake test && gmake install
+# mkdir build && cd build && cmake .. && gmake all && gmake test && gmake install
 $ git clone https://github.com/Pryancito/zeusircd.git
 "Change mariadb to mysql on headers of zeusircd/include/mysql.h"
 $ cd zeusircd
