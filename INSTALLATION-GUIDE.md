@@ -1,4 +1,4 @@
-## Installation on CentOS Redhat
+## Installation on CentOS 7
 
 ~~~
 $ sudo yum -y install epel-release
