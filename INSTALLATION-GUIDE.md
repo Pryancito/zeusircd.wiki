@@ -2,7 +2,7 @@
 
 ~~~
 $ sudo yum -y install epel-release
-$ sudo yum -y install wget nano gcc cpp gcc-c++ openssl-devel sqlite-devel git make icu-devtools gettext libmaxminddb-devel MariaDB-client MariaDB-shared qpid-proton-cpp-devel
+$ sudo yum -y install wget nano gcc cpp gcc-c++ openssl-devel sqlite-devel git make icu-devtools gettext libmaxminddb-devel MariaDB-client MariaDB-shared qpid-proton-cpp-devel libyaml-cpp-devel
 $ git clone https://github.com/Pryancito/zeusircd.git
 $ cd zeusircd
 $ ./configure
@@ -13,7 +13,7 @@ $ ./Zeus -start
 ## Installation on Debian 10
 
 ~~~
-$ sudo apt-get install nano gcc cpp g++ libssl-dev libsqlite3-dev git make gettext libicu-dev openssl libmaxminddb0 libmaxminddb-dev mmdb-bin libmariadb-dev libqpid-proton-cpp12-dev
+$ sudo apt-get install nano gcc cpp g++ libssl-dev libsqlite3-dev git make gettext libicu-dev openssl libmaxminddb0 libmaxminddb-dev mmdb-bin libmariadb-dev libqpid-proton-cpp12-dev libyaml-cpp-dev
 $ git clone https://github.com/Pryancito/zeusircd.git
 $ cd zeusircd
 $ ./configure
@@ -25,7 +25,7 @@ $ ./Zeus -start
 
 ~~~
 $ sudo add-apt-repository ppa:qpid/released
-$ sudo apt-get install nano gcc cpp g++ libssl-dev libsqlite3-dev git make gettext libicu-dev openssl libmaxminddb0 libmaxminddb-dev mmdb-bin libmariadb-dev libqpid-proton-cpp12-dev
+$ sudo apt-get install nano gcc cpp g++ libssl-dev libsqlite3-dev git make gettext libicu-dev openssl libmaxminddb0 libmaxminddb-dev mmdb-bin libmariadb-dev libqpid-proton-cpp12-dev libyaml-cpp-dev
 $ git clone https://github.com/Pryancito/zeusircd.git
 $ cd zeusircd
 $ ./configure
@@ -35,7 +35,7 @@ $ ./Zeus -start
 ## Installation on FreeBSD 12
 
 ~~~
-# pkg install gcc8 sqlite3 gmake gettext git bash nano libmaxminddb mariadb103-client cmake
+# pkg install gcc8 sqlite3 gmake gettext git bash nano libmaxminddb mariadb103-client cmake yaml-cpp
 # git clone https://github.com/apache/qpid-proton.git
 # cd qpid-proton
 # mkdir build && cd build && cmake .. && gmake all && gmake test && gmake install
@@ -54,6 +54,6 @@ If you want SSL support install certs by this way:
 $ cd tools
 $ ./gencert
 Don't forget to edit the config, enjoy !
-$ nano zeus.conf 
+$ nano zeus.yaml
 ~~~
-[More info](https://zeusircd.net)
+[More info](http://zeusircd.net)
