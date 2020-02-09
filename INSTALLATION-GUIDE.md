@@ -53,7 +53,8 @@ $ ./Zeus -start
 If you want SSL support install certs by this way:
 $ cd tools
 $ ./gencert
-Don't forget to edit the config, enjoy !
+Don't forget to copy and edit the config, enjoy !
+$ cp example.yaml zeus.yaml
 $ nano zeus.yaml
 ~~~
 [More info](http://zeusircd.net)
