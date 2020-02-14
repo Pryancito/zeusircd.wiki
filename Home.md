@@ -1,1 +1,1 @@
-Welcome to the zeusircd wiki!
+INSTALLATION GUIDE CLICK [HERE](https://github.com/Pryancito/zeusircd/wiki/INSTALLATION-GUIDE)
