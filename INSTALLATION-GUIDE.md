@@ -5,7 +5,7 @@ $ sudo yum -y install epel-release
 $ sudo yum -y install centos-release-scl
 $ sudo yum -y install devtoolset-7
 $ scl enable devtoolset-7 bash
-$ sudo yum -y install wget nano gcc cpp gcc-c++ openssl-devel sqlite-devel git make icu-devtools gettext libmaxminddb-devel MariaDB-client MariaDB-shared qpid-proton-cpp-devel libyaml-cpp-devel
+$ sudo yum -y install wget nano gcc cpp gcc-c++ openssl-devel sqlite-devel git make icu-devtools gettext libmaxminddb-devel MariaDB-client MariaDB-shared qpid-proton-cpp-devel yaml-cpp
 $ git clone https://github.com/Pryancito/zeusircd.git
 $ cd zeusircd
 $ ./configure
