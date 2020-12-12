@@ -16,7 +16,7 @@ $ sudo make install
 
 ~~~
 $ sudo yum -y install epel-release
-$ sudo yum -y install wget nano gcc cpp gcc-c++ openssl-devel sqlite-devel git make icu gettext libmaxminddb-devel mariadb-server yaml-cpp
+$ sudo yum -y install wget nano gcc cpp gcc-c++ openssl-devel sqlite-devel git make libicu-devel gettext libmaxminddb-devel mariadb-server yaml-cpp
 $ git clone https://github.com/Pryancito/zeusircd.git
 $ cd zeusircd
 $ ./configure
