@@ -35,7 +35,7 @@ $ make
 $ ./Zeus -start
 ~~~
 
-## Installation on Ubuntu 18.04
+## Installation on Ubuntu 20.04
 
 ~~~
 $ sudo add-apt-repository ppa:qpid/released
