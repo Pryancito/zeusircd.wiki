@@ -2,9 +2,9 @@
 
 ~~~
 $ sudo [apt|yum|pkg] install gcc g++ cmake cmake-curses-gui uuid-dev libssl-dev libsasl2-2 libsasl2-dev libsasl2-modules swig python-dev ruby-dev
-$ wget https://ftp.cixug.es/apache/qpid/proton/0.33.0/qpid-proton-0.33.0.tar.gz
-$ tar -xzf qpid-proton-0.33.0.tar.gz
-$ cd qpid-proton-0.33.0
+$ wget https://ftp.cixug.es/apache/qpid/proton/0.33.0/qpid-proton-0.34.0.tar.gz
+$ tar -xzf qpid-proton-0.34.0.tar.gz
+$ cd qpid-proton-0.34.0
 $ mkdir build
 $ cd build
 $ cmake .. -DCMAKE_INSTALL_PREFIX=/usr -DSYSINSTALL_BINDINGS=ON
