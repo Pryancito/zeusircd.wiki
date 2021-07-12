@@ -3,7 +3,7 @@
 ~~~
 [CentOS 8]
 $ sudo dnf group install "Development Tools"
-$ sudo dnf install -y python3 cyrus-sasl ruby-devel uuid-devel
+$ sudo dnf install -y python3 cyrus-sasl ruby-devel uuid-devel swig
 [Debian|Ubuntu]
 $ sudo apt install gcc g++ cmake cmake-curses-gui uuid-dev libssl-dev libsasl2-2 libsasl2-dev libsasl2-modules swig python-dev ruby-dev
 ~~~
