@@ -22,8 +22,6 @@ $ sudo make install
 
 ~~~
 $ sudo yum -y install epel-release
-$ wget https://download-ib01.fedoraproject.org/pub/epel/7/x86_64/Packages/e/epel-release-7-13.noarch.rpm
-$ sudo rpm -Uvh epel-release-7-13.noarch.rpm
 $ sudo yum -y install wget nano gcc cpp gcc-c++ openssl-devel sqlite-devel git make libicu-devel gettext libmaxminddb-devel mariadb-server mariadb-devel yaml-cpp-devel
 $ git clone https://github.com/Pryancito/zeusircd.git
 $ cd zeusircd
