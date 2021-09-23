@@ -30,7 +30,7 @@ $ make
 $ ./Zeus -start
 ~~~
 
-## Installation on Debian 10
+## Installation on Debian 10 and Ubuntu 20.04 based
 
 ~~~
 $ sudo apt-get install nano gcc cpp g++ libssl-dev libsqlite3-dev git make gettext libicu-dev openssl libmaxminddb0 libmaxminddb-dev mmdb-bin libmariadb-dev libyaml-cpp-dev
@@ -41,17 +41,6 @@ $ make
 $ ./Zeus -start
 ~~~
 
-## Installation on Ubuntu 20.04
-
-~~~
-$ sudo add-apt-repository ppa:qpid/released
-$ sudo apt-get install nano gcc cpp g++ libssl-dev libsqlite3-dev git make gettext libicu-dev openssl libmaxminddb0 libmaxminddb-dev mmdb-bin libmariadb-dev libyaml-cpp-dev
-$ git clone https://github.com/Pryancito/zeusircd.git
-$ cd zeusircd
-$ ./configure
-$ make
-$ ./Zeus -start
-~~~
 ## Installation on FreeBSD 12
 
 ~~~
