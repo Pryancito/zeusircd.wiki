@@ -33,7 +33,7 @@ $ ./Zeus -start
 ## Installation on Debian 10 and Ubuntu 20.04 based
 
 ~~~
-$ sudo apt-get install nano gcc cpp g++ libssl-dev libsqlite3-dev git make gettext libicu-dev openssl libmaxminddb0 libmaxminddb-dev mmdb-bin libmariadb-dev libyaml-cpp-dev
+$ sudo apt-get install nano gcc cpp g++ libssl-dev libsqlite3-dev git make gettext libicu-dev openssl libmaxminddb0 libmaxminddb-dev mmdb-bin libmariadb-dev libyaml-cpp-dev libmariadb-dev-compat
 $ git clone https://github.com/Pryancito/zeusircd.git
 $ cd zeusircd
 $ ./configure
@@ -46,7 +46,6 @@ $ ./Zeus -start
 ~~~
 # pkg install gcc9 sqlite3 gmake gettext git bash nano libmaxminddb mariadb103-client cmake yaml-cpp
 $ git clone https://github.com/Pryancito/zeusircd.git
-"Change mariadb to mysql on headers of zeusircd/include/mysql.h"
 $ cd zeusircd
 $ ./configure
 $ gmake
