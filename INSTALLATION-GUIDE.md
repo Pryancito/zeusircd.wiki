@@ -1,3 +1,8 @@
+## Standard installation on all systems including QPID ##
+~~~
+./install.sh
+~~~
+
 ## Installation of QPID PROTON ON ALL SYSTEMS
 
 ~~~
