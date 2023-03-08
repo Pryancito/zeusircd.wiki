@@ -1,5 +1,7 @@
 ## Standard installation on all systems including QPID ##
 ~~~
+$ git clone https://github.com/Pryancito/zeusircd.git
+$ cd zeusircd
 $ ./install.sh
 If you want SSL support install certs by this way:
 $ cd tools
