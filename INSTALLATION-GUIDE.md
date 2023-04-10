@@ -21,9 +21,9 @@ $ sudo dnf install -y python3 cyrus-sasl ruby-devel uuid-devel swig wget cmake
 $ sudo apt install gcc g++ cmake cmake-curses-gui uuid-dev libssl-dev libsasl2-2 libsasl2-dev libsasl2-modules swig python-dev ruby-dev wget
 ~~~
 ~~~
-$ wget https://www.zeusircd.net/qpid-proton-0.30.0.tar.gz
-$ tar -xzf qpid-proton-0.30.0.tar.gz
-$ cd qpid-proton-0.30.0
+$ wget https://www.zeusircd.net/qpid-proton-0.38.0.tar.gz
+$ tar -xzf qpid-proton-0.38.0.tar.gz
+$ cd qpid-proton-0.38.0
 $ mkdir build
 $ cd build
 $ cmake .. -DCMAKE_INSTALL_PREFIX=/usr -DSYSINSTALL_BINDINGS=ON
